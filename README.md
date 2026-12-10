@@ -1,6 +1,6 @@
 # SelamatPay AI — Scam & Fraud Support Agent
 
-A multilingual, policy-constrained prototype for investigating e-wallet scam reports and handing sensitive financial decisions to human reviewers.
+SelamatPay AI is a multilingual fraud support agent for e-wallet services, combining AI-assisted scam investigation, identity verification, risk assessment, policy-based decision-making and human escalation with tamper-evident auditing.
 
 ## Problem
 
@@ -11,10 +11,6 @@ Scam victims may report unauthorized or suspicious payments after funds have lef
 **Implemented:** English, Bahasa Melayu and Manglish support; identity-verification gates; trusted wallet investigation; transaction confirmation with a fresh-state recheck; deterministic policy rules; risk and priority triage; human handover; staged autonomy and kill switch; persistent action reservations and reviewer ticket tracking; tamper-evident auditing.
 
 **Validated scope:** Financial hold, emergency and approval paths pass isolated synthetic integration tests. Final live-practice evaluation ran with the operational kill switch active. It demonstrated verification, investigation, handover, dashboard, and audit endpoints, **not** live autonomous financial intervention or real reviewer approval.
-
-## Demo video
-
-**SelamatPay AI Demo** — the silent, captioned demonstration has been produced as an MP4 (2 minutes 59.5 seconds, approximately 5 MB). The GitHub-hosted video is **not uploaded or embedded yet**. See [demo evidence and publishing instructions](docs/demo-video.md). This statement must be replaced with the actual GitHub `user-attachments` URL after upload; no broken video URL is presented as finished.
 
 ## Architecture
 
@@ -48,7 +44,7 @@ These are **example Windows paths**, not portable one-command setup. A fresh eva
 
 Recorded case **C01550**: a Manglish-speaking customer reported a **RM470 completed payment**. The agent verified identity, investigated wallet evidence, presented the uniquely matched transfer, checked again that the transaction had not changed, and escalated the reported unauthorized transfer to staff. This was a **human handover**, not an agent-issued hold or reversal.
 
-In the local simulator: [case replay](http://localhost:8100/replay/C01550) and [case audit](http://localhost:8100/audit?case=C01550). The public [demo evidence notes](docs/demo-video.md) describe the recorded screens without publishing credentials, OTPs or transaction identifiers.
+In the local simulator: [case replay](http://localhost:8100/replay/C01550) and [case audit](http://localhost:8100/audit?case=C01550).
 
 ## Time saved and operational response
 
@@ -80,7 +76,6 @@ A privately supplied simulator owns wallets, settlement, reviewer actions and th
 ## Documentation
 
 - [System architecture](docs/architecture.md)
-- [Demo video and screenshot evidence plan](docs/demo-video.md)
 - [User guide](docs/user-guide.md)
 - [Evaluation](docs/evaluation.md)
 - [Costs and performance](docs/cost-performance.md)
