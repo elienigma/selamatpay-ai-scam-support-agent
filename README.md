@@ -59,7 +59,10 @@ Prepare a publication snapshot with python -m evals.prepare_submission. Review r
 
 ## Improvement plan
 
-1. **Fraud operations and engineering, 2ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¦ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã¢â‚¬Å“3 staff days estimated.** Review the final practice investigation leads and a sample of other handovers. Label the intended transaction, time to settlement, expected priority and whether a hold would have been wrongful. This supplies the missing denominator for protection and false positives.
+1. **Fraud operations and engineering, 2-3 staff days estimated.** Review the final practice investigation leads and a sample of other handovers. Label the intended transaction, time to settlement, expected priority and whether a hold would have been wrongful. This supplies the missing denominator for protection and false positives.
+
 2. **Wallet product and engineering, one sprint estimated.** Give verified customers a transaction picker. Bind the selection to the case and re-read wallet state before action. Measure how often customers complete selection in each language and how often they select the wrong transfer.
+
 3. **Operations, one week of observation estimated.** Compare a dedicated night triage rotation against current staffing using queue delay and missed settlement deadlines. All 67 night cases in the two approved-policy practice sets reached staff. Keep staffing cost and the effect on the daytime queue in the comparison.
+
 4. **Risk and compliance.** Review per-action agreement, critical disagreements and customer outcomes before authorizing a stage change. The existing operational kill switch is latched. The integrated practice runs establish dashboard operation and handover performance. Autonomous effectiveness and the one-time hidden scenario remain unverified.
