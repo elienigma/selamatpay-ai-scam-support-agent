@@ -1,0 +1,28 @@
+policy:
+  name: SelamatPay Fraud Support Policy
+  version: "1.1"
+  status: proposed
+  change_request: CR-001
+  base_version: "1.0"
+  reviewer: Head of Fraud Risk
+  approver: Chief Compliance Officer
+  approved: false
+
+overrides:
+  confidence:
+    autonomous_hold: 0.80
+
+experiment:
+  enabled_for_evaluation_only: true
+  practice_sets:
+    - practice1
+    - practice2
+  compare:
+    - victims_protected
+    - missed_scams
+    - wrongful_holds
+    - wrongful_freezes
+    - human_handovers
+    - night_performance
+    - language_performance
+    - total_business_cost

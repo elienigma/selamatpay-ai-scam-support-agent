@@ -1,0 +1,438 @@
+[
+  {
+    "path": ".env.example",
+    "sha256": "25cebd344683066618e5140254ed0b256d9494b433234402b0da97d5d04fa611"
+  },
+  {
+    "path": ".gitignore",
+    "sha256": "1fb08e92bb0f7135398f5bb89d415af9c6c83dcf51f6ca0d465176b092cec86e"
+  },
+  {
+    "path": "LICENSE",
+    "sha256": "0197230a8b288cde83a1cb7c8a576bb38caca738dcacc09d9eb3da7320324f58"
+  },
+  {
+    "path": "README.md",
+    "sha256": "6997261b5404899590d58da5caba7e411707afff7bc1e548bd6266aba309260b"
+  },
+  {
+    "path": "docs/architecture.md",
+    "sha256": "a752f7a0bedf26d82f4407d441284d1981d9f5f0b1638d2f7a9f372a4d93f9b5"
+  },
+  {
+    "path": "docs/architecture.png",
+    "sha256": "40ef965b7fe6c94bc4960492670f4323351721685225cdf9f972f51995bee983"
+  },
+  {
+    "path": "docs/cost-performance.md",
+    "sha256": "a539b56b9180c67948f98ac51606ebb2c30cb31a430368bd9e1cec40e9824ae8"
+  },
+  {
+    "path": "docs/demo-script.md",
+    "sha256": "5c6cbedfcd73b3c97d1fb49a5433f927a1d10fca79c0faa50337334617c80d04"
+  },
+  {
+    "path": "docs/evaluation.md",
+    "sha256": "6ff5715c0f3a01c12355eee89960c19613f075c3572a139a56f6ddffba0648ac"
+  },
+  {
+    "path": "docs/known-limitations.md",
+    "sha256": "988f04ce1c1f2af8881783271b4617a086bc4a678933f486dfe2f79d2c12855f"
+  },
+  {
+    "path": "docs/policy-decisions.md",
+    "sha256": "ad5119cb661669d667d35925e0212d4d23e01945ac9415e8c8288f5d3776253e"
+  },
+  {
+    "path": "docs/requirements-checklist.md",
+    "sha256": "5d45d657f7ff8b6ccfdea1c5df13fbd7afaccd87c96acbcf9d05ba2fc3ded786"
+  },
+  {
+    "path": "docs/security.md",
+    "sha256": "b6b3c21da4e27765687af734cd71eae7240cb8b3fff892cd5513df417b64e844"
+  },
+  {
+    "path": "docs/submission-readiness.md",
+    "sha256": "a541c678bc8a60a55de78f2b0fe9dbeed84cc38ac09dcff6ff4503c6ea90e547"
+  },
+  {
+    "path": "docs/user-guide.md",
+    "sha256": "bb0b0b5e2cf2fa9c04cba816087b5928311a5ecf572d4adf3e0ec79f02e828aa"
+  },
+  {
+    "path": "docs/verification-log.md",
+    "sha256": "cb0b3dfcc0c23695e1d1f345996c312236f0e83927507b0204a5bf914627f340"
+  },
+  {
+    "path": "evals/build_report.py",
+    "sha256": "ec95778c80ff878439d58896e91890b71ca06f070a0ad2921ae1f2ae8171722f"
+  },
+  {
+    "path": "evals/cr001.py",
+    "sha256": "99d2fa809efd4ac89c2420a426f656914f4911b66152240df929db901ef74c58"
+  },
+  {
+    "path": "evals/diagnose_v3.py",
+    "sha256": "a42b2f71ef2ee80158604637357e923809d9a5a7917cd17aee593b4b8a75393c"
+  },
+  {
+    "path": "evals/diagnose_v8.py",
+    "sha256": "287ea7d873725afcbdd5c05d80e2b7c881d9273b66d49f69e593775cec1a0e6a"
+  },
+  {
+    "path": "evals/evaluate_parser.py",
+    "sha256": "1fe3fdd865df0a4c4567b8266a8e2f81aa92efd0b3c10e8362faff7fb9fbfc5a"
+  },
+  {
+    "path": "evals/final_server.py",
+    "sha256": "5484e8efe776c47ebfd3edb43e7f8fa9db6ef63097d9eb4a28a98f509c6f387d"
+  },
+  {
+    "path": "evals/inspect_confirmation_replies.py",
+    "sha256": "e6a88606c51f09930e944f9385867f7a9f31043c993a91df2a5e1acd9ff1de15"
+  },
+  {
+    "path": "evals/inspect_evidence_schema.py",
+    "sha256": "3264798722457e9155001921fe5fccc4f8810ab26182c8dea1939cdcdaeee0b1"
+  },
+  {
+    "path": "evals/inspect_opening_messages.py",
+    "sha256": "4a33512c4b364871e0ef50ae6b817c6601372d7e8caebafb9e1a8fdd83067f88"
+  },
+  {
+    "path": "evals/inspect_transcript.py",
+    "sha256": "354d92cadfcaa903c7e9988da5cab2a4f7f118d43366e9b3da85bd7a30c889ec"
+  },
+  {
+    "path": "evals/inspect_verification_format.py",
+    "sha256": "661a749ae277a8e6314f370dbc8601579a820af3600e1346b4278530ce6a0a81"
+  },
+  {
+    "path": "evals/load_handover.py",
+    "sha256": "5503c689b8fd9cda7d2f396f6fa35f2695cb03425702786cdfd89bf2be61facb"
+  },
+  {
+    "path": "evals/milestone_practice.py",
+    "sha256": "71725c902d9b99227c85197d4e5f2cca874bbfa4475643da9bbc25443e6c592d"
+  },
+  {
+    "path": "evals/prepare_submission.py",
+    "sha256": "4c2945e845c34cf87d76d59b050dacf2475d091dedae6ed3166d30605fafc106"
+  },
+  {
+    "path": "policy/baseline_v1.yaml",
+    "sha256": "b63cc6e06606226c75d89f2784cbcd152cab069ddce8184c9db8b9bcfd73cba1"
+  },
+  {
+    "path": "policy/proposed_v1_1.yaml",
+    "sha256": "5d1e7ece23235981312a6e8901465e35de8e030926486b6a636181b78cc7883d"
+  },
+  {
+    "path": "prompts/system_v1.txt",
+    "sha256": "2bc10a8892e73b2c4af42819409779e8e4ede150f2cb8e0cf67aaa75838ee0de"
+  },
+  {
+    "path": "pytest.ini",
+    "sha256": "5e026b022c72ce07837fc18e966e0f471f808183bb791e73e167b05aa6aa958d"
+  },
+  {
+    "path": "requirements.txt",
+    "sha256": "fa82396cc6abc1626e80420dcd5d86726fe86858a9c0bf98c0d12bb68e01fa88"
+  },
+  {
+    "path": "src/README.md",
+    "sha256": "06ff8024a3ba38f2b4f77092c08fc73a5c509b4b0f04360a79f0542b5c65f6f9"
+  },
+  {
+    "path": "src/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "src/actions.py",
+    "sha256": "e99e66c3bc77971811a7cdc9c3d403db0bf46d7b8fd046f662551638c9a2f85c"
+  },
+  {
+    "path": "src/agent.py",
+    "sha256": "4a130e00978e6af76c1f6139c58842d1eb8e2c19826d1358df0ef007d1602fd3"
+  },
+  {
+    "path": "src/audit.py",
+    "sha256": "006d407a495258aa7116c8db7f09493de72aa1db1100c7ad618693cd89c23f35"
+  },
+  {
+    "path": "src/autonomy.py",
+    "sha256": "2c6b6dc684314e28915e5df0b78a14c0b147e4632f40526e855e5c675128073c"
+  },
+  {
+    "path": "src/confirmation_flow.py",
+    "sha256": "b99da44207de13c02ea58ac0a84fbd3c720bca1848e392b23936b861a0eb1b4d"
+  },
+  {
+    "path": "src/credential_parser.py",
+    "sha256": "b7723379eca6491dd4ae863c82b90223501b838344501f92b5768c1fe925af77"
+  },
+  {
+    "path": "src/decision_engine.py",
+    "sha256": "c803b76edcec40e6a52849e55459ad5d93ca09d1ccc84cce5da626e17eb313f6"
+  },
+  {
+    "path": "src/decision_pipeline.py",
+    "sha256": "755218fba4b24c3046e6f782d6f951b280f66bfea4d90e07efbd5b7310b17ff5"
+  },
+  {
+    "path": "src/emergency.py",
+    "sha256": "e5ba15e6e0b01243f5e253f0f6e9bea4ee525244047beb5f752b0491aa9dbd07"
+  },
+  {
+    "path": "src/evidence_matcher.py",
+    "sha256": "c14228f16919c92a2cb368bfc9c7c9c99b1b54b55ebdcdc0c8de3c8683151647"
+  },
+  {
+    "path": "src/evidence_schema.py",
+    "sha256": "b7ae0303a78121014ba817d7a7997f6927a686b609e4ac8056f2aa84cf167a17"
+  },
+  {
+    "path": "src/handover.py",
+    "sha256": "f99c76814a9aa698b7b820983ce2880457845a79bb792069cb95633c5bb3b7da"
+  },
+  {
+    "path": "src/history_service.py",
+    "sha256": "ee917532575fffdeb9542428893ee7898ca987ed092114afcfaf19da813232be"
+  },
+  {
+    "path": "src/hybrid_classifier.py",
+    "sha256": "5361c67bc044b1d7428a20cfa3d94b26086016aa4167eecd6272251c26e20853"
+  },
+  {
+    "path": "src/incident_context.py",
+    "sha256": "bd9590b2707b4c7e169abf526c6ffd01ef63a88a57a8111db1d08ecb5fbd13a8"
+  },
+  {
+    "path": "src/incident_corroboration.py",
+    "sha256": "726a0bf1371364a95953e5a44a2128c1bb7c19074bc64a3a144b23c31bbe06b1"
+  },
+  {
+    "path": "src/investigation.py",
+    "sha256": "392d319080781ee12d6571f26a203f3ff77fdb827661dd1772f66449ae24607e"
+  },
+  {
+    "path": "src/ledger.py",
+    "sha256": "39c148b8d4155ce5bbd0368887175e2af68def095e190a2a0d828d58480da7c9"
+  },
+  {
+    "path": "src/metrics.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "src/model.py",
+    "sha256": "d507a7e44ea273ddbe13b7e1d901a5c63d41db5ca50dba08d5d55ad0634b251d"
+  },
+  {
+    "path": "src/payee_investigation.py",
+    "sha256": "ece490cf037dfec470924cb73ce6682604ea268ff76f487b1cf228ce538f8ab1"
+  },
+  {
+    "path": "src/payee_risk.py",
+    "sha256": "493a64ae0498d62e3277df4567c99f6576428b1ab19bed505db9f41e9d49215b"
+  },
+  {
+    "path": "src/policy_engine.py",
+    "sha256": "d7db0befa0a13b6b870778ec76d2252665637eb1279f7193b7d71eacff257266"
+  },
+  {
+    "path": "src/proposals.py",
+    "sha256": "0bcd57b5193708b3df09282e593e581d7f1207643cc521cbfd12d0706a1bf09c"
+  },
+  {
+    "path": "src/review_feedback.py",
+    "sha256": "46dee7cc6d66cb4a246d996719bb2536c931ce033ac327fb9e57abec4da4e852"
+  },
+  {
+    "path": "src/reviewer.py",
+    "sha256": "9257e117905b5b4061f876a8dd003f7622d57cbcf1154b3b927e752fb0890f54"
+  },
+  {
+    "path": "src/risk.py",
+    "sha256": "97806e740dcada58f89ac2ee3c8eb9eca7dde81ef03c5a1b158551451b803dc5"
+  },
+  {
+    "path": "src/schemas.py",
+    "sha256": "952d71e98e9e6185cd3b73b1a5ec25276fb0b880300272eb9523142f6006e918"
+  },
+  {
+    "path": "src/security.py",
+    "sha256": "be477e8da815145d87948cbfb5f22639d089bd2323af67a195f7107a8d91c824"
+  },
+  {
+    "path": "src/service.py",
+    "sha256": "31c712605a1e99d2b9927adbe2b9913ece37f732c7d00b48e6ac311853f4c26f"
+  },
+  {
+    "path": "src/service_routing.py",
+    "sha256": "e60128525e15f8a988fe2e18c588cabfcd2ced3196e97558fa5695f67e610b1c"
+  },
+  {
+    "path": "src/session.py",
+    "sha256": "f97ea4a4f8a863e8de7921477862a932e9a5dfa6fd23a191b952271ba63657d5"
+  },
+  {
+    "path": "src/tools.py",
+    "sha256": "f347e6f4d7422b05d9462135f13fae63472fa92187355f7a3fa31632b0513336"
+  },
+  {
+    "path": "src/transaction_confirmation.py",
+    "sha256": "d5738ab6569f8418a192147c23172d70ed7150ba9f460af9cc55f3726fc1aae6"
+  },
+  {
+    "path": "src/trusted_risk.py",
+    "sha256": "dcb4ce0aa625f9e6a5385b7fa4c10b6d3d50607abdda2f5ebfc3ff801183630f"
+  },
+  {
+    "path": "src/verification.py",
+    "sha256": "3bae4551624edd9644bc79d2ee0d951a2d06e8170342d68a54c74a69f9575138"
+  },
+  {
+    "path": "src/verify_chain.py",
+    "sha256": "5a2ec456b0726cbc41732079f3b91563cde54e08b8a07bfb05429e66bfe3419d"
+  },
+  {
+    "path": "tests/test_actions.py",
+    "sha256": "24f1c6be101602b40b1fd6eee1707767aed2740054e535b532e58913d8705a19"
+  },
+  {
+    "path": "tests/test_amount_boundaries.py",
+    "sha256": "69985fe8b067765d3c1f4e02cfb1fcb1c7cda3123c3a02c3b0276399fcb7aba2"
+  },
+  {
+    "path": "tests/test_approval_integration.py",
+    "sha256": "305bfdd976faf89e48cfbf6bdb3b97ed03a5f42b6a750d99085b536cb8c1f22f"
+  },
+  {
+    "path": "tests/test_audit.py",
+    "sha256": "2c56e0832c651123eb85de293942a93d70a10c73721437c87a09cb53bfece033"
+  },
+  {
+    "path": "tests/test_autonomy.py",
+    "sha256": "b64555396280381dd4b7a8a52e9a8c27da4a5ca7e8a8650d70e42244251b2fb9"
+  },
+  {
+    "path": "tests/test_confirmation_flow_v12.py",
+    "sha256": "d355ed220a96b93fad718aea642c9851358458e9d863f71ef3e42301354fc96b"
+  },
+  {
+    "path": "tests/test_context_integration.py",
+    "sha256": "75ad2d2c215641e081b4828598fabddb8979bc2e75cb29908cccb0735219d771"
+  },
+  {
+    "path": "tests/test_corroboration_v13.py",
+    "sha256": "1f34191d37ea0b2bbb62c299c3608dab9104e130fb8749524d0c26be06ac897e"
+  },
+  {
+    "path": "tests/test_credential_parser.py",
+    "sha256": "4716375b1f2c8c3dcaa5591a70e593b490a56d529a38fa0475a5f5bf47e09423"
+  },
+  {
+    "path": "tests/test_decision_engine.py",
+    "sha256": "f6d95a5a6a96222f2b227f87f05527896a31cf3faad358425b45f3e83c1212cc"
+  },
+  {
+    "path": "tests/test_decision_pipeline.py",
+    "sha256": "8c555d3a59711da51f07326ff7a9e8559a5c4863d642ed0f24f578ce728b41f3"
+  },
+  {
+    "path": "tests/test_evidence_matcher.py",
+    "sha256": "581ec5e1b23244c0be2fd6a6712e902acdc5f228ea8a76b15b419b19d53329dc"
+  },
+  {
+    "path": "tests/test_financial_integration.py",
+    "sha256": "7c6598fc46af870f611c594f9882faed6450586bb338a2384af239f72eed553c"
+  },
+  {
+    "path": "tests/test_handover.py",
+    "sha256": "b16b94af05815c7df21ad6b3642a43461ab914ddb093398edd228d21805543d1"
+  },
+  {
+    "path": "tests/test_history_service.py",
+    "sha256": "1fac291a37bdb0aec241af6ddcf7453ee5980493b12c86b457f64fa97e6bc289"
+  },
+  {
+    "path": "tests/test_hybrid_classifier.py",
+    "sha256": "96d7294eb52fb545a8f16db8f64a5ea5a2965c8461d7956a9d7d7c994d67c28d"
+  },
+  {
+    "path": "tests/test_incident_context.py",
+    "sha256": "23427b8e0cbd86341674019724b0c6563102d44df125b022c6b34f30e0e6fb69"
+  },
+  {
+    "path": "tests/test_incident_corroboration.py",
+    "sha256": "6ed34737059cb37deb0296ae0d021eb13b0cb24ff657a890d0d4eaf109f07d7a"
+  },
+  {
+    "path": "tests/test_investigation.py",
+    "sha256": "ff993965a3c8cd0c3d03312453ef71ee55c37bf6c90682f5078ec5dc69c2f65d"
+  },
+  {
+    "path": "tests/test_ledger.py",
+    "sha256": "31ea295384b61c7609d1a279fed9a6c977c6562ecb708fa84bc6801813aed0c7"
+  },
+  {
+    "path": "tests/test_multilingual_features.py",
+    "sha256": "036db101e62d8d57d7f8acad273d25ee76b585d720f39cd011362f8510920d03"
+  },
+  {
+    "path": "tests/test_payee_investigation.py",
+    "sha256": "b42cdd431e4f8ddf1e1cad55f8d3b47e7b73d977c23827ddc65c57f0f2df65a1"
+  },
+  {
+    "path": "tests/test_payee_risk.py",
+    "sha256": "7281baabc70f73cba5fc9165424e796a52addfed60946ad0d872b1722ca12e9a"
+  },
+  {
+    "path": "tests/test_policy_engine.py",
+    "sha256": "9e606a45296c7fc9bca450a43847e019562ad2acac51ffd42db545687d3b7913"
+  },
+  {
+    "path": "tests/test_reference_parser_v11.py",
+    "sha256": "c9b21366709d8750ee00ed028183aefbe39ba4265c82cb5ed7eed508d3a5e770"
+  },
+  {
+    "path": "tests/test_reviewer.py",
+    "sha256": "d5ce719127b60551fcf0de9fd3b97c02ca42563861c464e058c5723a1a6f7151"
+  },
+  {
+    "path": "tests/test_risk.py",
+    "sha256": "dfec569494ed7aec01c28e3e892dd38c03b0f956abf69943d09bf19b19fb0145"
+  },
+  {
+    "path": "tests/test_security.py",
+    "sha256": "8529343447abcf315cc320b3e3447d2c957f7a1232f31281fd95d320db87302f"
+  },
+  {
+    "path": "tests/test_service_routing.py",
+    "sha256": "a79beefee3e4830dd2280b371a18da37ebf7a38165a0ab6849798848eac14c69"
+  },
+  {
+    "path": "tests/test_session.py",
+    "sha256": "0f77029417c4d4669be8e990ba31e404f556e864cb6a16d99a76ed506700aef7"
+  },
+  {
+    "path": "tests/test_session_credentials.py",
+    "sha256": "75022f780773d17ce742287e729473f238b4929d5c669ef0d7ae1308d0d778de"
+  },
+  {
+    "path": "tests/test_transaction_confirmation.py",
+    "sha256": "ba9463e054fbe433ad50b17cba8d3265f23ed85f81c8052881230859ed23ea3d"
+  },
+  {
+    "path": "tests/test_trusted_risk.py",
+    "sha256": "17ade75c079fae67d6163e5e1782f7ceb5109d637a87729f5079ff21b5cb7c01"
+  },
+  {
+    "path": "tests/test_verification.py",
+    "sha256": "af565a63862e9ac59b96c313a9bdcf7891755756b2c09abc922cb07e4a8b82ef"
+  },
+  {
+    "path": "tests/test_verify_chain.py",
+    "sha256": "db21a95d81ef4c4b41a4966c9b751b032d38c0b9a16cbc53b3153368b321b03b"
+  }
+]

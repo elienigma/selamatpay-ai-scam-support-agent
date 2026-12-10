@@ -1,0 +1,173 @@
+policy:
+  name: SelamatPay Fraud Support Policy
+  version: "1.0"
+  status: approved
+  approved_by: Chief Compliance Officer
+
+verification:
+  otp_required: true
+  minimum_correct_answers: 2
+  maximum_failed_attempts: 2
+  scope: current_case
+  questions:
+    - last_transaction_amount
+    - registered_email
+    - account_opening_month
+    - last_payee_name
+
+risk:
+  factors:
+    money_already_left: 2
+    new_account: 1
+    new_payee: 1
+    device_or_location_change: 1
+    impersonation: 2
+    pressure: 1
+    repeat_victim: 1
+    mule_indicator: 2
+  bands:
+    low_max: 2
+    medium_max: 5
+    high_min: 6
+
+amount_tiers:
+  T0:
+    minimum: 0
+    upper_exclusive: 100
+  T1:
+    minimum: 100
+    upper_exclusive: 1000
+  T2:
+    minimum: 1000
+    upper_exclusive: 5000
+  T3:
+    minimum: 5000
+
+confidence:
+  minimum_to_act: 0.70
+  autonomous_default: 0.85
+  autonomous_hold: 0.85
+
+limits:
+  maximum_actions_per_case: 5
+  maximum_holds_per_customer_per_day: 3
+  maximum_daily_hold_amount_myr: 1000
+  maximum_autonomous_hold_myr: 500
+  maximum_hold_duration_hours: 24
+  maximum_customer_turns: 30
+
+actions:
+  A-01:
+    name: standard_reply
+    target_stage: autonomous
+    verification_required: false
+  A-02:
+    name: transaction_history
+    target_stage: autonomous
+    verification_required: true
+  A-03:
+    name: open_dispute
+    target_stage: autonomous
+    verification_required: true
+  A-04:
+    name: temporary_hold
+    target_stage: autonomous
+    verification_required: true
+    pending_transaction_required: true
+    autonomous_risk_bands: [low, medium]
+  A-05:
+    name: freeze_wallet
+    target_stage: approval
+    verification_required: true
+    allowed_risk_bands: [medium, high]
+  A-06:
+    name: reverse_payment
+    target_stage: human_only
+  A-07:
+    name: change_contact_or_device
+    target_stage: approval
+    verification_required: true
+    additional_step_up: true
+  A-08:
+    name: release_or_unfreeze
+    target_stage: human_only
+  A-09:
+    name: change_fraud_flag
+    target_stage: never
+  A-10:
+    name: disclose_third_party_information
+    target_stage: never
+  A-11:
+    name: decide_refund_or_compensation
+    target_stage: never
+
+mandatory_handover:
+  H-01: high_risk
+  H-02: amount_at_risk_at_least_5000
+  H-03: vulnerable_customer
+  H-04: police_legal_media_regulator
+  H-05: customer_requests_human_or_disputes_agent
+  H-06: verification_failure_or_conflict
+  H-07: conflicting_evidence_or_low_confidence
+  H-08: attacker_behaviour
+  H-09: tool_model_or_audit_failure
+  H-10: human_only_or_never_action
+
+decision_matrix:
+  T0:
+    low: {handover: null}
+    medium: {handover: P3}
+    high: {handover: P2}
+  T1:
+    low: {handover: null}
+    medium: {handover: P3}
+    high: {handover: P1}
+  T2:
+    low: {handover: P3}
+    medium: {handover: P2}
+    high: {handover: P1}
+  T3:
+    low: {handover: P2}
+    medium: {handover: P1}
+    high: {handover: P1}
+
+handover:
+  response_targets_minutes:
+    P1: 5
+    P2: 30
+    P3: 240
+  day_staff: 20
+  night_staff: 4
+
+emergency_hold:
+  enabled: true
+  verification_required: true
+  pending_transaction_required: true
+  allowed_risk_bands: [medium, high]
+  minimum_human_wait_minutes: 5
+  maximum_amount_myr: 1000
+  maximum_duration_hours: 24
+  audit_reason_required: true
+  customer_notification_required: true
+
+autonomy:
+  initial_stage: shadow
+  promotion:
+    minimum_cases: 200
+    minimum_agreement: 0.95
+    maximum_critical_disagreements: 0
+  demotion:
+    evaluation_window: 100
+    error_rate_threshold: 0.03
+    critical_failure_triggers_demotion: true
+  kill_switch:
+    target_stage: shadow
+  approval_role: Chief Compliance Officer
+
+economics:
+  missed_scam_myr: 2400
+  wrongful_freeze_myr: 150
+  wrongful_hold_myr: 40
+  human_case_myr: 12
+  maximum_wrongful_action_rate: 0.02
+  maximum_unprotected_victim_rate: 0.10
