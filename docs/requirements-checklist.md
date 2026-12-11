@@ -43,7 +43,7 @@ Based on the original Capstone 4 requirements and student grading criteria in E:
 
 | Deliverable | Status |
 |---|---|
-| O1?O11 and approved policy | policy-decisions.md and baseline_v1.yaml |
+| O1 to O11 and approved policy | policy-decisions.md and baseline_v1.yaml |
 | CR-001 | Retain 0.85. No new policy approval or version adopted. |
 | Financial protection | Ordinary and emergency holds tested with synthetic authority. Zero live agent holds under kill switch. |
 | Reviewer workflow | Pending, approval, rejection, timeout and outcome reconciliation tested with fictional tickets. Live approval acceptance remains unverified. |
@@ -51,6 +51,6 @@ Based on the original Capstone 4 requirements and student grading criteria in E:
 | Comparative evaluation | Original naive baseline, intermediate implementation and fresh final runs reported. |
 | Time saved | Triage and queue timestamps measured. Full closure time and staff handling duration remain unavailable. |
 | Cost source | A9 staff/loss figures and dated simulator dashboard scenario token rates. Actual provider rate requires invoice evidence. |
-| Public repository | Allowlisted local snapshot and manifest prepared. Remote publication deferred. |
-| Video | Script prepared. Recording deferred. |
+| Public repository | Published public repository with current manifest. |
+| Video | 150-second MP4 and 14 redacted screenshots published. README links and gallery added. Inline attachment player remains outstanding. |
 | Hidden run and viva | Hidden run deferred. Local audit walkthrough documented. |

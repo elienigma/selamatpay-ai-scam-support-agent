@@ -12,6 +12,16 @@ Scam victims may report unauthorized or suspicious payments after funds have lef
 
 **Validated scope:** Financial hold, emergency and approval paths pass isolated synthetic integration tests. Final live-practice evaluation ran with the operational kill switch active. It demonstrated verification, investigation, handover, dashboard, and audit endpoints, **not** live autonomous financial intervention or real reviewer approval.
 
+## Demo video
+
+[![Play the 2 minute 30 second demonstration](docs/screenshots/01-introduction.png)](docs/SelamatPay_AI_Demo.mp4)
+
+[Play the MP4](docs/SelamatPay_AI_Demo.mp4) ? [Screenshot gallery](docs/demo-evidence.md) ? [Verification report](docs/SelamatPay_AI_Demo_Verification.md)
+
+The captioned 1080p recording combines current simulator interactions with a labelled verified practice case, policy rules, staff console, audit integrity and dashboard results. Current customer and attacker requests went directly to staff. Financial protection and operational approval remain unverified under the preserved kill switch.
+
+The repository stores the MP4. The assignment's inline README video player still requires a GitHub user-attachment upload.
+
 ## Architecture
 
 ![SelamatPay AI architecture](docs/architecture.png)
@@ -104,3 +114,8 @@ ChatGPT and Codex assisted with implementation guidance, editing, documentation,
 ## License
 
 [MIT](LICENSE). The generic licence attribution should be reviewed by the repository owner.
+
+
+## Submission
+
+Hand in [eli_edwin_capstone4.txt](eli_edwin_capstone4.txt) with the public repository URL. The file uses ELI EDWIN from the earlier capstone submission. Review that spelling before submission. [Submission status](docs/submission-readiness.md) lists remaining assessment and evidence requirements.

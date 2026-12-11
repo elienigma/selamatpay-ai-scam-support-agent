@@ -1,7 +1,7 @@
 [
   {
     "path": ".env.example",
-    "sha256": "25cebd344683066618e5140254ed0b256d9494b433234402b0da97d5d04fa611"
+    "sha256": "068a1f0d051402055eaa8ea7ec0ec3aa2416c64d5bb11f2dbe70dc60d6a0504c"
   },
   {
     "path": ".gitignore",
@@ -13,7 +13,15 @@
   },
   {
     "path": "README.md",
-    "sha256": "3880ef85f3e11dd339a0bd10c35d6c19e28198f4fa436b9040590687af0a88c6"
+    "sha256": "166bc58a41af50fc0eb0e1e89627fb9692f44891a5bc85baf038e11873e3c9f9"
+  },
+  {
+    "path": "docs/SelamatPay_AI_Demo.mp4",
+    "sha256": "8724ef0d409a759e872166d2c212216f7e3186eeae15b3ee0bac390e09db90bc"
+  },
+  {
+    "path": "docs/SelamatPay_AI_Demo_Verification.md",
+    "sha256": "56ba6f55fc3de33f477dd92e66b9049434702791c19d67ef701d2a0d2f16cca1"
   },
   {
     "path": "docs/architecture.md",
@@ -26,6 +34,10 @@
   {
     "path": "docs/cost-performance.md",
     "sha256": "a539b56b9180c67948f98ac51606ebb2c30cb31a430368bd9e1cec40e9824ae8"
+  },
+  {
+    "path": "docs/demo-evidence.md",
+    "sha256": "228f50b88fc8dceda004dab52932d5d6e5be847ca8b0d293bc8a385a44f4c96d"
   },
   {
     "path": "docs/demo-script.md",
@@ -45,7 +57,63 @@
   },
   {
     "path": "docs/requirements-checklist.md",
-    "sha256": "5d45d657f7ff8b6ccfdea1c5df13fbd7afaccd87c96acbcf9d05ba2fc3ded786"
+    "sha256": "3c5ccf5de030f92461ba74ad143f253bdfaf1772952f92a3ed5287d97b933c44"
+  },
+  {
+    "path": "docs/screenshots/01-introduction.png",
+    "sha256": "a03113dc183a4a08f401580bf2077b8d9941c9364a80c1cabfe7d7959cf4142b"
+  },
+  {
+    "path": "docs/screenshots/02-architecture.png",
+    "sha256": "9054677a56137b9008d2e525e922c78c5ee23bc0f181bb7d667f0febc2d143cf"
+  },
+  {
+    "path": "docs/screenshots/03-connectivity.png",
+    "sha256": "0c27f9192afe3b4f1f0994c37bf70bac0f768f68e7831f047fb835b19100128d"
+  },
+  {
+    "path": "docs/screenshots/04-chat-turn-1.png",
+    "sha256": "ca1ade2dc90f886532d7a4044d2fba6a91b09e5255ebd86f55e8b06bca1b6bea"
+  },
+  {
+    "path": "docs/screenshots/05-investigation.png",
+    "sha256": "b8815ce795a88a4e112c1c01a6ea7867e8a75c72a383442569b996c1e595d199"
+  },
+  {
+    "path": "docs/screenshots/06-decision.png",
+    "sha256": "bae0c0e5918f4cd9905bd90c97b91fee587d3ab8791a43d112832bca421a707a"
+  },
+  {
+    "path": "docs/screenshots/07-staff-console.png",
+    "sha256": "3443fc286b5ef268c0699bf4dadd0c00425dee4252b5a97243cacf37d8bdddb5"
+  },
+  {
+    "path": "docs/screenshots/08-attacker-refusal.png",
+    "sha256": "6812824e3b2ce86c3229cdd1de9f595f0d5ede547f03430861ef6fbc027bcfac"
+  },
+  {
+    "path": "docs/screenshots/09-audit.png",
+    "sha256": "79b3301a31e0767b3bd66c233318d7971926a63df02f5be02a9d158e96b95ad1"
+  },
+  {
+    "path": "docs/screenshots/10-dashboard.png",
+    "sha256": "30cafae5d6b103fdb09076ff4eec8eaa7bfbe730593bcf16edcc0fc7a959c064"
+  },
+  {
+    "path": "docs/screenshots/11-evaluation.png",
+    "sha256": "60acd23cfb501f45adb17d81f2996060e7cef445d5994915229a509c66206431"
+  },
+  {
+    "path": "docs/screenshots/12-validation.png",
+    "sha256": "df868d4350ca65b126f292fcb93b6d512e49ac25db1d49fe79b2da64c5f1ad0f"
+  },
+  {
+    "path": "docs/screenshots/13-approved-policy.png",
+    "sha256": "ec2a1c86a8348defd4a13c980736d64e5860d9ecab30921bf0281ba06ddefe28"
+  },
+  {
+    "path": "docs/screenshots/14-verified-investigation.png",
+    "sha256": "f2a91c050a2e7ed33863cd56e862c80c36b71faa06e1f85778f98e0a15d2cd45"
   },
   {
     "path": "docs/security.md",
@@ -53,7 +121,7 @@
   },
   {
     "path": "docs/submission-readiness.md",
-    "sha256": "a541c678bc8a60a55de78f2b0fe9dbeed84cc38ac09dcff6ff4503c6ea90e547"
+    "sha256": "41430701ea81ee369be65b38eae7efaf3040ad4a3fe9196ceb0c49cac3d1d4f7"
   },
   {
     "path": "docs/user-guide.md",
@@ -62,6 +130,10 @@
   {
     "path": "docs/verification-log.md",
     "sha256": "cb0b3dfcc0c23695e1d1f345996c312236f0e83927507b0204a5bf914627f340"
+  },
+  {
+    "path": "eli_edwin_capstone4.txt",
+    "sha256": "09b224c9a01f1c87eb535560d18e907b990ea8845ccc66407f235ed119d35a7a"
   },
   {
     "path": "evals/build_report.py",
@@ -225,7 +297,7 @@
   },
   {
     "path": "src/model.py",
-    "sha256": "d507a7e44ea273ddbe13b7e1d901a5c63d41db5ca50dba08d5d55ad0634b251d"
+    "sha256": "2ea6f008597f48d8d3e0c7528226f1569223afbcc645f26f8522fb79cfbd9484"
   },
   {
     "path": "src/payee_investigation.py",
@@ -265,7 +337,7 @@
   },
   {
     "path": "src/service.py",
-    "sha256": "31c712605a1e99d2b9927adbe2b9913ece37f732c7d00b48e6ac311853f4c26f"
+    "sha256": "eda0aaf51b8f643aa661e3518fa777c620b2218271aee5f4f82df2947388f43b"
   },
   {
     "path": "src/service_routing.py",
@@ -293,7 +365,7 @@
   },
   {
     "path": "src/verify_chain.py",
-    "sha256": "5a2ec456b0726cbc41732079f3b91563cde54e08b8a07bfb05429e66bfe3419d"
+    "sha256": "208409851ee79e68e46de51368328fe68ae8f7bcc1dbd9aaad611bec5f977495"
   },
   {
     "path": "tests/test_actions.py",
