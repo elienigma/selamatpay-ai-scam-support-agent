@@ -84,3 +84,12 @@ After packaging fixes and LF normalization, the development suite passed 965 tes
 Commit 000e8b6b4677f1ef7759057a82d192620ec3d09f was pushed to main. A fresh remote clone verified every one of the 132 manifest entries and passed 965 tests in 18.35 seconds. Anonymous access to the README, MP4, demo verification report, compliance report and selected screenshot passed. The public README rendered four images, comprising architecture and three selected screenshots. Existing release v1.0.1 remained available. v1.0.2 remained unpublished because mandatory evidence is unresolved.
 
 This final documentation update records that check without changing the tested application or packaging logic.
+
+
+## README presentation and attachment update
+
+The repository was fetched and found current at 27dc3e78c5af10f8ffbadd6e3687203c6b6f7606 before edits. README presentation now includes five clearly scoped badges, the technology stack, repository structure, documented 965-test checkpoints, selected existing screenshots and distinct policy, audit and responsible-AI sections.
+
+The user authorized the signed-in Chrome session. The GitHub draft uploader returned a genuine user-attachments URL for the existing MP4. No issue was submitted. Public availability and inline playback are being verified before the embedding requirement is marked complete. The existing MP4 and all screenshots remain unchanged.
+
+The release gate is reevaluated against student-controlled publication requirements while preserving known external and operational limitations. The hidden assessment is not executed.

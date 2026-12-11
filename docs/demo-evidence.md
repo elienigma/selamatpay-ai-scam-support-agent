@@ -59,3 +59,5 @@ The original 14 screenshots are preserved. Captions identify current interaction
 ![Verified investigation timeline](screenshots/14-verified-investigation.png)
 
 [Verification report](SelamatPay_AI_Demo_Verification.md)
+
+The README selects the investigation, dashboard and audit screenshots from this complete gallery. The existing 14 images remain unchanged during the presentation update.

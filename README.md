@@ -1,11 +1,19 @@
 # SelamatPay AI — Scam & Fraud Support Agent
 
-A multilingual e-wallet support agent that verifies identity, investigates suspicious payments and applies code-enforced policy before escalating or proposing an action.
+**ELI EDWIN · Capstone 4 · Malaysian e-wallet support**
 
-**Author — ELI EDWIN**
-**Capstone 4 · Approved policy v1.0 · English, Bahasa Melayu and Manglish**
+![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Documented regression tests](https://img.shields.io/badge/regression-965%20passed-238636)
+[![MIT licence](https://img.shields.io/badge/licence-MIT-blue)](LICENSE)
+[![Approved policy](https://img.shields.io/badge/approved%20policy-v1.0-6554C0)](policy/baseline_v1.yaml)
+![Evaluated model](https://img.shields.io/badge/evaluated%20model-gpt--4.1--mini-412991)
 
-## Problem
+SelamatPay AI verifies customer identity, investigates suspicious payments and applies deterministic policy before escalating or proposing an action. It supports English, Bahasa Melayu and Manglish, with persistent governance and an auditable decision trail.
+
+The test badge records the verified 11 December 2026 regression checkpoint. Live practice ran under a latched operational kill switch. Financial execution and approval paths are tested with synthetic authority in isolated fixtures.
+
+
+## Problem statement
 
 Scam victims need help while a payment may still be pending. The supplied baseline assumes a 25-minute first human response by day and three hours at night. The assistant must gather evidence quickly, protect account information, resist impersonation and leave staff in control of sensitive decisions.
 
@@ -20,7 +28,9 @@ Scam victims need help while a payment may still be pending. The supplied baseli
 
 Financial paths pass isolated tests with synthetic authority. The preserved operational kill switch keeps live financial execution in shadow. Final practice demonstrated verification, investigation and handover.
 
-## Demo video
+## System demonstration video
+
+https://github.com/user-attachments/assets/5b113b17-10ed-4469-9fc0-ee8ceaafc9c7
 
 [Play SelamatPay AI Demo](docs/SelamatPay_AI_Demo.mp4)
 
@@ -28,13 +38,39 @@ The captioned recording is 150 seconds, 1920 × 1080 at 24 FPS, 1.90 MB, with no
 
 [Verification](docs/SelamatPay_AI_Demo_Verification.md) · [Screenshot gallery](docs/demo-evidence.md) · [All screenshots](docs/screenshots/)
 
-The guide requires a genuine GitHub attachment URL for an inline README player. The available browser requires sign-in at the uploader. The MP4 link above is available while attachment embedding remains open.
+The genuine attachment above was uploaded through the authorized Chrome session. The repository MP4 link remains available as a fallback. Public inline playback is being verified.
 
-## Architecture
+## Visual system architecture
 
 ![System architecture](docs/architecture.png)
 
 The simulator owns wallets, settlement and staff decisions. AI classifies sanitized features. Code validates evidence, computes risk, applies policy and enforces authority. Staff decide restricted actions. [Design and data flow](docs/architecture.md)
+
+## Technology stack
+
+| Layer | Technology and role |
+| --- | --- |
+| Runtime | Python 3.10+ |
+| Agent and tool adapters | HTTP endpoints and HTTPX |
+| Structured validation and policy | Pydantic, PyYAML and deterministic Python rules |
+| Persistent controls | SQLite governance, proposals and action reservations |
+| Audit integrity | SHA-256 chain and private HMAC anchor |
+| Evaluated AI model | gpt-4.1-mini through an OpenAI-compatible interface |
+| Test framework | pytest with isolated synthetic fixtures |
+| Simulator and screens | Separately supplied Docker-based simulator |
+| Demonstration production | Playwright and FFmpeg |
+
+## Repository structure
+
+```text
+src/          Agent, verification, investigation, policy and audit
+policy/       Approved baseline and documented candidate policy
+prompts/      Versioned AI instructions
+tests/        Synthetic conversations and regression tests
+evals/        Evaluation and safe-publication utilities
+docs/         Architecture, evidence, video and reports
+MANIFEST.json SHA-256 hashes of intended publication files
+```
 
 ## Installation and execution
 
@@ -59,7 +95,7 @@ The evaluation launcher requires the existing private results/governance.db. A p
 
 Open http://localhost:8100/setup, configure http://host.docker.internal:9022 and inspect six endpoint checks. Dashboard, replay, staff and audit are simulator screens. The agent API requires authentication.
 
-## Example investigation
+## Example customer investigation
 
 Recorded C01550 concerns a Manglish report of a RM470 completed payment. The agent verified identity, gathered evidence, presented the matched transfer, confirmed it against a fresh read and requested staff assistance. These records supply investigation and handover evidence.
 
@@ -67,7 +103,15 @@ Recorded C01550 concerns a Manglish report of a RM470 completed payment. The age
 
 [Audit explanation](docs/audit-example.md) · [Local replay](http://localhost:8100/replay/C01550)
 
-## Evaluation and comparison
+## Policy enforcement and AI governance
+
+Policy v1.0 remains the approved baseline. Identity, evidence, amount, risk, confidence and current action stage are checked in code. The most restrictive rule governs. Human-only and prohibited actions retain their restrictions.
+
+Persistent reservations prevent duplicate requests. A reviewer approval grants no assumption that execution succeeded. The controller checks explicit outcomes and retains uncertain reservations for reconciliation.
+
+[Policy decisions O1–O11 and CR-001](docs/policy-decisions.md) · [Shadow, promotion and demotion evidence](docs/governance-report.md)
+
+## Evaluation and comparative results
 
 Historical measurements were collected on 10 December 2026 and reaggregated on 11 December. No new practice set or hidden assessment was run during this audit.
 
@@ -81,9 +125,29 @@ Final exports contain 17 staff holds, zero agent holds/freezes and zero executab
 
 ![Practice2 dashboard](docs/screenshots/10-dashboard.png)
 
-The original suite passed 961 tests on 11 December in 16.19 seconds. A focused financial, approval, security and audit selection passed 92 tests in 4.78 seconds. Four publication regressions were then added. [Compliance](docs/submission-readiness.md) records the final combined result. These selections overlap.
 
-[Detailed evaluation](docs/evaluation.md)
+
+[Detailed evaluation and error analysis](docs/evaluation.md)
+
+## Automated testing and validation
+
+| Verified scope, 11 December 2026 | Result |
+| --- | --- |
+| Development regression suite | 965 passed in 18.27 seconds |
+| Publication checkout suite | 965 passed in 15.13 seconds |
+| Fresh GitHub clone | 965 passed in 18.35 seconds |
+| Focused financial, approval, security and audit selection | 92 passed in 4.78 seconds |
+| Dependency integrity | No broken requirements |
+
+The 965-test suite includes four publication regressions. Selections overlap and are not added together. The 73 tests displayed in the video are a separate historical preparation result.
+
+```cmd
+python -m pytest -q
+python -m pytest -q tests/test_financial_integration.py tests/test_approval_integration.py tests/test_security.py tests/test_audit.py
+python -m pytest -q tests/test_publication_prepare.py
+```
+
+[Validation log](docs/verification-log.md) · [Full compliance report](docs/submission-readiness.md)
 
 ## Time-saving analysis
 
@@ -104,46 +168,73 @@ The 120 cases reported 279,968 input and 15,556 output tokens. At dashboard scen
 
 At A9's RM12 per staff case, 100% referral implies RM240,000 per 20,000 cases. Infrastructure, scam losses and complete handling duration require additional evidence. [Calculations](docs/cost-performance.md)
 
-## Security, privacy and load
+## Security, privacy and load testing
 
 Authentication, case tokens, verification, tool validation and sanitized features restrict access. Secrets, simulator data, databases and anchors are excluded from publication. Production use needs staff identity management, a hosting decision and a privacy assessment.
 
 The historical 200-request model-outage drill returned 200 P1 handovers at p95 2.46 seconds. Full model-backed investigation at concurrency 200 remains unmeasured. [Security and failures](docs/security.md)
 
-## AI harness, audit and governance
+## Audit integrity and explainability
 
-Structured model output is validated. Policy and stages gate actions. Reservations prevent duplicate execution. Uncertain outcomes require reconciliation. Prompt, model and policy versions appear in the audit.
+The private audit records case, actor, evidence summary, decision, outcome, confidence and policy/model/prompt provenance. SHA-256 links detect chain edits. The authenticated endpoint additionally checks its private HMAC anchor.
 
-The historical checkpoint contained 3,235 records. The current 3,267-record private audit passed independent chain and authenticated endpoint checks on 11 December.
+At the verified 11 December checkpoint, all 3,267 private records passed both checks. The earlier 3,235-record count describes a historical checkpoint. A safe audit explanation reconstructs verification, confirmation and handover without publishing raw payloads.
 
 ![Redacted audit viewer](docs/screenshots/09-audit.png)
 
-[Audit explanation](docs/audit-example.md) · [Promotion and demotion report](docs/governance-report.md)
+[Recorded audit explanation](docs/audit-example.md) · [Audit implementation](src/audit.py)
 
-## Assumptions and limitations
+## AI harness and responsible AI
+
+AI classifies sanitized incident features and provides structured outputs for validation. Plain code computes risk and enforces policy, authority, retries and safe fallback behaviour. Prompt and model versions remain traceable.
+
+The assistant discloses AI involvement, offers a human, preserves the customer's language and avoids unsupported refund or protection promises. Confirmation, proposal, approval and successful execution are separate recorded outcomes. [Architecture](docs/architecture.md) · [Security and privacy](docs/security.md)
+
+## Assumptions and known limitations
 
 The fictional simulator owns financial outcomes and human decisions. Live protection, operational approval, closure-time savings, label-based fairness and hidden assessment remain unverified. The video lacks the guide's required protection, approval and explicit attacker-refusal outcomes. [Known limitations](docs/known-limitations.md)
 
-## Improvement plan
+The saved exports lack labels needed for protection, false-positive and group fairness rates. Full case review and closure timing remain unavailable. A maximum wallet-freeze interval awaiting human review needs policy-owner clarification.
+
+## Future improvement plan
 
 1. Fraud operations and engineering should label matched pending-payment outcomes before promotion. Allow 2–3 staff days for the initial sample and review its labour cost.
 2. Product and engineering should provide a verified transaction picker and test incorrect selections across languages. Estimate one sprint and retain fresh-state checks.
 3. Operations should compare night triage staffing with queue delays over one week, budgeting against RM12 per handled case and the 67 night referrals.
 4. Risk and compliance should review genuine agreement, critical disagreements and outcomes before granting authority. Evidence collection and legal review determine deployment cost.
 
-## AI assistance
+## Publication integrity
+
+The previous checkpoint verified 132 manifest entries. The current manifest is regenerated after presentation changes and checked against both staged Git bytes and the published checkout.
+
+The exact reviewed MP4 and all 14 redacted screenshots are preserved byte for byte. Text uses LF line endings. Private settings, simulator assets, runtime databases, audit anchors and confidential assessment material are excluded.
+
+[SHA-256 manifest](MANIFEST.json) · [Publication checks and open requirements](docs/submission-readiness.md)
+
+## Supporting documentation
+
+| Document | Purpose |
+| --- | --- |
+| [User guide](docs/user-guide.md) | Installation, existing operational state and fresh shadow startup |
+| [Policy decisions](docs/policy-decisions.md) | Baseline, O1–O11 and CR-001 |
+| [Evaluation](docs/evaluation.md) | Comparative results, languages and error analysis |
+| [Cost and timing](docs/cost-performance.md) | Measured inputs and scenario assumptions |
+| [Security](docs/security.md) | Privacy, authentication, failure and load controls |
+| [Governance report](docs/governance-report.md) | Stages, promotion/demotion and evidence limits |
+| [Demo evidence](docs/demo-evidence.md) | Complete redacted screenshot gallery |
+| [Video verification](docs/SelamatPay_AI_Demo_Verification.md) | Media checks and recorded scope |
+| [Requirement checklist](docs/requirements-checklist.md) | FR/NFR traceability |
+| [Submission compliance](docs/submission-readiness.md) | Verified deliverables and blockers |
+| [Release notes](docs/release-notes-v1.0.2.md) | Prepared v1.0.2 notes and release gate |
+
+## AI assistance disclosure
 
 ChatGPT and Codex assisted with implementation, documentation, evaluations, redacted recording and this audit. The student must explain the code, policy and evidence during the viva.
 
-## Licence and supporting documentation
+## Author and MIT licence
 
-MIT, copyright 2026 ELI EDWIN. [Licence](LICENSE)
+**ELI EDWIN**
 
-- [Run instructions](docs/user-guide.md)
-- [Policy decisions O1–O11 and CR-001](docs/policy-decisions.md)
-- [Traceability](docs/requirements-checklist.md)
-- [Verification log](docs/verification-log.md)
-- [Compliance and blockers](docs/submission-readiness.md)
-- [Release status](docs/release-notes-v1.0.2.md)
-- [SHA-256 manifest](MANIFEST.json)
-- [Hand-in file](eli_edwin_capstone4.txt)
+MIT, copyright 2026 ELI EDWIN. [Full licence](LICENSE)
+
+The [hand-in file](eli_edwin_capstone4.txt) contains the author and public repository URL. Private simulator materials and customer records are excluded from this licence's project publication.

@@ -44,7 +44,7 @@ The private supplied README sections 8–11, GITHUB_GUIDE sections 2 and 6–7, 
 | Configuration example and exclusion rules | .env.example, .gitignore | Verified | Empty secrets and excluded paths checked | Actual simulator/configuration remain private |
 | Video duration, format, captions and privacy | MP4, verification report | Verified technical scope | Decode, playback, OCR and visual inspection | Dense UI text benefits from pause |
 | Video shows protection, approval, refusal and audit | video and screenshots | Partially demonstrated | Actual scenes reviewed | Protection, approval and explicit refusal not demonstrated |
-| Video plays inside README | README | Pending browser authentication | Uploader redirects to sign-in | Genuine attachment URL unavailable |
+| Video plays inside README | README | Pending public playback verification | Genuine upload URL obtained through the authorized Chrome session | Public player verification pending |
 | Architecture and selected screenshots in README | README, docs/screenshots/ | Verified | Links and rendering checked | Redaction intentionally obscures payloads |
 | Named hand-in text file | eli_edwin_capstone4.txt | Verified | Name and repository URL checked | Student hands file to assessor |
 | Hidden live scenario and viva | No run claimed | Pending authorization | Restriction preserved | Hidden assessment not accessed or executed |
@@ -83,7 +83,7 @@ The pre-revision history scan covered 140 file blobs and found no current creden
 
 ## Required next evidence
 
-An authenticated GitHub browser upload is needed for the inline attachment player. Authorized operational evidence is needed for protection, approval and explicit refusal. Full case timing and labels are needed for savings and acceptance rates. The separate freeze-review interval needs policy-owner clarification. Hidden assessment and viva remain external tasks. The final-release gate stays closed until mandatory checks are resolved.
+A genuine GitHub attachment has now been uploaded through the authorized Chrome session. Public inline playback is being verified. Authorized operational evidence is needed for protection, approval and explicit refusal. Full case timing and labels are needed for savings and acceptance rates. The separate freeze-review interval needs policy-owner clarification. Hidden assessment and viva remain external tasks. The final-release gate stays closed until mandatory checks are resolved.
 
 ## Publication byte verification
 

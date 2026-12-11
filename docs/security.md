@@ -22,4 +22,4 @@ All 14 screenshots and 75 video frames were reviewed. Sensitive payloads and ide
 
 Publication requires exact reviewed media paths, PNG/MP4 signatures and the size limit. It normalizes text to LF, validates source before writing, preserves Git metadata and rejects unexpected files.
 
-The uploader requires GitHub browser sign-in. [Compliance](submission-readiness.md) records unresolved attachment and assessment requirements.
+The previously unavailable upload session was authorized in Chrome. A genuine attachment has been uploaded, with public playback verification pending. [Compliance](submission-readiness.md) records unresolved attachment and assessment requirements.

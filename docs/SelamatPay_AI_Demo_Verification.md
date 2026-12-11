@@ -28,4 +28,4 @@ Current customer and attacker requests went to staff. Existing C01550 shows veri
 
 The 73 isolated tests shown in the video remain a historical preparation result. The final audit separately ran the original 961 tests and a 92-test selection including audit tests. After four publication regressions were added, the publication suite passed 965 tests in 15.13 seconds. These selections overlap.
 
-The guide requires a genuine GitHub attachment player in the README. The available uploader requires sign-in. Direct MP4 and screenshot links are available while attachment embedding is blocked.
+A genuine attachment was uploaded through the authorized Chrome session during the README presentation update. Its URL is inserted on its own line in the README. Public inline rendering and playback are being verified. The repository MP4 and screenshot links remain available.

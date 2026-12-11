@@ -52,7 +52,7 @@ Based on the original Capstone 4 requirements and student grading criteria in E:
 | Time saved | Triage and queue timestamps measured. Full closure time and staff handling duration remain unavailable. |
 | Cost source | A9 staff/loss figures and dated simulator dashboard scenario token rates. Actual provider rate requires invoice evidence. |
 | Public repository | Published public repository with current manifest. |
-| Video | 150-second MP4 and 14 redacted screenshots published. README links and gallery added. Inline attachment player remains outstanding. |
+| Video | 150-second MP4 and 14 redacted screenshots published. README links and gallery added. Genuine attachment uploaded; public inline playback verification pending. |
 | Hidden run and viva | Hidden run and viva pending authorization. Annotated safe audit example published. |
 
 ## Final audit scope
