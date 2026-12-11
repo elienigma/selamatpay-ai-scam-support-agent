@@ -78,3 +78,9 @@ Packaging now preserves reviewed media and normalizes text to LF. Four regressio
 ## Final normalized-tree regression
 
 After packaging fixes and LF normalization, the development suite passed 965 tests in 18.27 seconds and the publication suite passed 965 in 15.13 seconds. pip check reported no broken requirements. The four publication tests are included in those counts. All 132 intended publication files are covered by the manifest. Media remain byte-identical to fetched main.
+
+## Remote verification after publication
+
+Commit 000e8b6b4677f1ef7759057a82d192620ec3d09f was pushed to main. A fresh remote clone verified every one of the 132 manifest entries and passed 965 tests in 18.35 seconds. Anonymous access to the README, MP4, demo verification report, compliance report and selected screenshot passed. The public README rendered four images, comprising architecture and three selected screenshots. Existing release v1.0.1 remained available. v1.0.2 remained unpublished because mandatory evidence is unresolved.
+
+This final documentation update records that check without changing the tested application or packaging logic.
