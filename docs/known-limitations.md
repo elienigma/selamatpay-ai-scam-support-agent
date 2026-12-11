@@ -14,4 +14,13 @@ The local reviewer CLI assumes a trusted operator with filesystem access. It doe
 
 The final 200-request load drill exercises model-outage handover with p95 2.46 seconds. A complete 200 simultaneous model-backed investigation capacity test and provider cost verification remain unmeasured. Cloud processing requires a separate production privacy and hosting assessment.
 
-This directory was not an initialized Git repository when inspected with the actual Git executable. The allowlisted publication snapshot is prepared locally. A public remote, final human review, final video and the one-time hidden assessment await explicit authorisation. The simulator and private datasets are excluded from that snapshot.
+
+## Submission evidence
+
+The public repository contains the completed video and 14 screenshots. Playback and decoding pass. The available uploader requires GitHub sign-in, so inline README attachment playback remains outstanding.
+
+Current filmed chats went to staff. Verification and investigation use a labelled existing case. Operational protection, approval and explicit attacker-refusal evidence remain outstanding. Hidden scenario and viva remain pending.
+
+Full closure and staff handling times are unavailable. Label-based protection and wrongful-action rates cannot be established. Historical and current audit counts refer to separate checkpoints.
+
+The packaging script includes exact reviewed media paths and LF-normalized SHA-256 hashes. Private runtime state and simulator materials remain excluded.

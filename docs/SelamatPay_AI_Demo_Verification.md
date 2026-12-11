@@ -1,18 +1,31 @@
-# SelamatPay AI demonstration verification
+# SelamatPay AI Demo verification
 
-Prepared 11 December 2026.
+The original completed recording is preserved byte for byte. It combines current interactions with labelled practice evidence. The architecture summarizes the implementation, and navigation pacing was adjusted during preparation.
 
-- File is SelamatPay_AI_Demo.mp4.
-- Duration is 150.0 seconds at 24 frames per second.
-- Resolution is 1920 by 1080 pixels.
-- Size is 1,899,659 bytes, below 10 MB.
-- H.264 MP4, YUV420p, fast-start playback, with no audio stream.
-- Browser playback advanced with readyState 4 and no media error.
-- FFmpeg decoded the complete final file without errors.
-- All 14 saved screenshots were inspected. OCR checked screenshots and 30 video frames sampled at five-second intervals. Sampled text contained zero matches to configured secrets. The numeric OCR flag in a chat screenshot was a reply-timing value.
-- Customer messages, credential entry, tool evidence payloads and transaction identifiers are masked. An additional opaque redaction covers the practice replay payee column.
-- Fresh isolated financial, approval and security tests returned 73 passed in 5.03 seconds. Independent hash-chain verification returned OK.
+## Independent check, 11 December 2026
 
-The recording combines current system interactions with the explicitly captioned existing practice case C01550 and Practice2 dashboard. The new customer and attacker chats were handed directly to staff. The existing case supplies verified investigation evidence. Connectivity displays the existing six passing checks. The architecture slide summarizes the documented implementation.
+| Check | Result |
+| --- | --- |
+| Duration | 150.0 seconds |
+| Resolution | 1920 × 1080 |
+| Frame rate and count | 24 FPS, 3,600 frames |
+| Size | 1,899,659 bytes, below 10 MB |
+| Format | H.264 High, YUV420p, MP4 |
+| Audio | None |
+| Full FFmpeg decode | Passed |
+| Browser | Playback advanced, readyState 4, no media error |
+| Screenshots | All 14 PNGs at 1920 × 1080 |
 
-Capture pacing was adjusted to make a 2 minute 30 second film. The operational kill switch remained latched. Reviewer controls, governance settings, simulator reset and hidden assessment were untouched. No financial success or reviewer approval was created for filming. Screenshots and video are saved locally for review.
+English captions are readable at full resolution. Dense policy and audit text benefits from pause and full-size screenshots. Minor question-mark arrow glyphs remain from original capture. Their labelled architecture flow is readable and the existing recording is retained.
+
+## Privacy review
+
+All screenshots and 75 frames sampled at two-second intervals were reviewed with OCR and selected full-size checks. No configured-secret match was found. Timing and audit-display OCR flags were investigated. Customer replies, credential entry, payloads and transaction IDs are masked. The payee column has an additional opaque redaction. Sampling leaves uncertainty between frames and for arbitrary names.
+
+## Recorded scope
+
+Current customer and attacker requests went to staff. Existing C01550 shows verification, investigation and confirmation. Dashboard and audit expose saved/current evidence. No operational approval or successful financial intervention was created for filming.
+
+The 73 isolated tests shown in the video remain a historical preparation result. The final audit separately ran the original 961 tests and a 92-test selection including audit tests. After four publication regressions were added, the publication suite passed 965 tests in 15.13 seconds. These selections overlap.
+
+The guide requires a genuine GitHub attachment player in the README. The available uploader requires sign-in. Direct MP4 and screenshot links are available while attachment embedding is blocked.

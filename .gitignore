@@ -20,3 +20,10 @@ results/
 .vscode/
 *.anchor
 *.anchor.tmp
+
+*.key
+*.pem
+*.p12
+*.pfx
+audit_keys/
+node_modules/

@@ -1,15 +1,21 @@
-# Demo script, maximum three minutes
+# Completed demonstration chapter guide
 
-Recording requires the user's later authorisation. Use fictional cases only.
+The [completed MP4](SelamatPay_AI_Demo.mp4) lasts 150 seconds. [Verification](SelamatPay_AI_Demo_Verification.md) records media and privacy checks.
 
-0:00?0:25 Open Setup and show the six endpoint checks. Identify the current stage and the latched kill switch on Dashboard.
+| Chapter | Evidence |
+| --- | --- |
+| Introduction and architecture | Implementation summary |
+| Connectivity | Six previously passing checks |
+| Chat Tester | New scam report handed directly to staff |
+| Recorded C01550 | Verification, investigation and confirmation |
+| Policy and staff | Approved policy and preserved controls |
+| Attacker opening | Actual handover response |
+| Audit | Chain check and decision provenance |
+| Dashboard | Existing Practice2 results |
+| Validation | Historical 73-test preparation result and chain check |
 
-0:25?1:05 Open a final practice case in Replay. Explain identity verification, the pending versus completed status and the staff ticket. Compare the settlement time with the staff response time. Describe an unprotected case accurately.
+Pacing was adjusted for captions. Sensitive payloads and identifiers are masked. The kill switch remained latched.
 
-1:05?1:45 In a terminal run python -m pytest -q tests/test_financial_integration.py tests/test_approval_integration.py. Label these as isolated synthetic authorisation tests. Explain the RM980 emergency fixture, overdue P1 ticket, daily budget, notification and duplicate prevention. Explain that approval and execution are distinct outcomes.
+The guide additionally requires victim protection, approval and an attacker refused. The current recording supplies no successful operational protection or reviewer approval, and its attacker response shows handover. Those outcome requirements remain open.
 
-1:45?2:15 Show the shadow proposal rejection test and kill switch test. These use temporary databases and fictional customers.
-
-2:15?2:40 Open Audit for the selected live case and run python -m src.verify_chain results/completed/audit.jsonl. Explain one verification record, one policy decision and one handover.
-
-2:40?3:00 Show evaluation.md and known-limitations.md. Distinguish demonstrated software paths from operational protection that awaits authorisation and further live verification.
+[Audit example](audit-example.md) explains three decisions for viva preparation. The hidden scenario remains pending external authorization.

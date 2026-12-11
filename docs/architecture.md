@@ -37,3 +37,11 @@ A pending proposal is reconciled on subsequent verified case messages. Restart r
 Emergency holds require a verified, confirmed MYR pending transaction, medium or high risk, confidence at least 0.85, live autonomous authority, an overdue pending P1 ticket, persistent budget availability and a successful audit write before the call. Fresh wallet evidence must still equal the confirmed transaction. The simulator receives a maximum 24 hour hold and owns expiry and staff release. Unavailable or unrecognised ticket evidence fails closed.
 
 Transaction confirmation can bind an explicit stop/dispute reply to the uniquely presented transaction. The second wallet read must match its case, identifier, amount, status, currency, payee and timestamp within the challenge lifetime. Merely recognizing a payment or expressing urgency does not confirm a disputed target.
+
+## Users and implementation boundary
+
+Customers use simulator chat. Support staff receive handovers and approval requests. Fraud analysts and managers inspect decisions. Compliance and audit require read-only evidence. The local operator holds private keys and must follow separate operational approvals.
+
+AI classifies sanitized features. Code validates outputs, computes risk, enforces policy and reserves actions. Staff own restricted decisions and releases. [Governance report](governance-report.md) and [audit example](audit-example.md) explain these boundaries.
+
+The architecture image and completed media are public. Raw verification answers, wallet payloads and runtime logs remain private.

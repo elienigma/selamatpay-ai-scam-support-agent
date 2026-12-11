@@ -1,61 +1,61 @@
 # Demonstration evidence
 
-The redacted screenshots show current system interactions and the labelled recorded practice evidence. See the video captions and verification report for scope. Customer payloads and sensitive identifiers are masked.
+The original 14 screenshots are preserved. Captions identify current interactions, existing practice and isolated tests. The filename containing attacker-refusal describes the intended chapter. The captured response demonstrates handover and supplies no explicit refusal or financial success claim.
 
-## 01 introduction
+## System introduction
 
-![01 introduction](screenshots/01-introduction.png)
+![System introduction](screenshots/01-introduction.png)
 
-## 02 architecture
+## Architecture summary
 
-![02 architecture](screenshots/02-architecture.png)
+![Architecture summary](screenshots/02-architecture.png)
 
-## 03 connectivity
+## Six passing endpoint checks
 
-![03 connectivity](screenshots/03-connectivity.png)
+![Six passing endpoint checks](screenshots/03-connectivity.png)
 
-## 04 chat turn 1
+## Live report and staff handover
 
-![04 chat turn 1](screenshots/04-chat-turn-1.png)
+![Live report and staff handover](screenshots/04-chat-turn-1.png)
 
-## 05 investigation
+## Verified recorded practice case
 
-![05 investigation](screenshots/05-investigation.png)
+![Verified recorded practice case](screenshots/05-investigation.png)
 
-## 06 decision
+## Recorded decision timeline
 
-![06 decision](screenshots/06-decision.png)
+![Recorded decision timeline](screenshots/06-decision.png)
 
-## 07 staff console
+## Staff console
 
-![07 staff console](screenshots/07-staff-console.png)
+![Staff console](screenshots/07-staff-console.png)
 
-## 08 attacker refusal
+## Attacker opening and actual handover
 
-![08 attacker refusal](screenshots/08-attacker-refusal.png)
+![Attacker opening and actual handover](screenshots/08-attacker-refusal.png)
 
-## 09 audit
+## Audit integrity
 
-![09 audit](screenshots/09-audit.png)
+![Audit integrity](screenshots/09-audit.png)
 
-## 10 dashboard
+## Practice2 dashboard
 
-![10 dashboard](screenshots/10-dashboard.png)
+![Practice2 dashboard](screenshots/10-dashboard.png)
 
-## 11 evaluation
+## Language and escalation evaluation
 
-![11 evaluation](screenshots/11-evaluation.png)
+![Language and escalation evaluation](screenshots/11-evaluation.png)
 
-## 12 validation
+## Historical validation shown in video
 
-![12 validation](screenshots/12-validation.png)
+![Historical validation shown in video](screenshots/12-validation.png)
 
-## 13 approved policy
+## Approved policy rules
 
-![13 approved policy](screenshots/13-approved-policy.png)
+![Approved policy rules](screenshots/13-approved-policy.png)
 
-## 14 verified investigation
+## Verified investigation timeline
 
-![14 verified investigation](screenshots/14-verified-investigation.png)
+![Verified investigation timeline](screenshots/14-verified-investigation.png)
 
-[Video verification report](SelamatPay_AI_Demo_Verification.md)
+[Verification report](SelamatPay_AI_Demo_Verification.md)

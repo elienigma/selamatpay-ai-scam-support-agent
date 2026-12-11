@@ -1,6 +1,6 @@
 # Requirement evidence checklist
 
-Based on the original Capstone 4 requirements and student grading criteria in E:\Capstone4_student. These statuses distinguish implementation evidence from operational acceptance. The one-time hidden assessment is deferred.
+Based on the original Capstone 4 requirements and student grading criteria in E:\Capstone4_student. These statuses distinguish implementation evidence from operational acceptance. The hidden assessment remains pending external authorization.
 
 | Requirement | Scope | Evidence and status |
 |---|---|---|
@@ -43,7 +43,7 @@ Based on the original Capstone 4 requirements and student grading criteria in E:
 
 | Deliverable | Status |
 |---|---|
-| O1 to O11 and approved policy | policy-decisions.md and baseline_v1.yaml |
+| O1–O11 and approved policy | policy-decisions.md and baseline_v1.yaml |
 | CR-001 | Retain 0.85. No new policy approval or version adopted. |
 | Financial protection | Ordinary and emergency holds tested with synthetic authority. Zero live agent holds under kill switch. |
 | Reviewer workflow | Pending, approval, rejection, timeout and outcome reconciliation tested with fictional tickets. Live approval acceptance remains unverified. |
@@ -53,4 +53,10 @@ Based on the original Capstone 4 requirements and student grading criteria in E:
 | Cost source | A9 staff/loss figures and dated simulator dashboard scenario token rates. Actual provider rate requires invoice evidence. |
 | Public repository | Published public repository with current manifest. |
 | Video | 150-second MP4 and 14 redacted screenshots published. README links and gallery added. Inline attachment player remains outstanding. |
-| Hidden run and viva | Hidden run deferred. Local audit walkthrough documented. |
+| Hidden run and viva | Hidden run and viva pending authorization. Annotated safe audit example published. |
+
+## Final audit scope
+
+The authoritative sources are the supplied README sections 8–11, GITHUB_GUIDE sections 2 and 6–7, grading criteria A–M and SP-URS-004 v1.1, including FR-01–FR-26, NFR-01–NFR-08 and Annexes A, B and E. Private assignment files are excluded.
+
+[Compliance report](submission-readiness.md) records methods and blockers. [Governance](governance-report.md) and [audit example](audit-example.md) explain stage and replay evidence. Full closure timing, label-based acceptance rates, live protection, operational approval, explicit attacker refusal, inline playback and hidden/viva evidence remain outstanding.

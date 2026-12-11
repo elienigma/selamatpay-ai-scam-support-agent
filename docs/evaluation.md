@@ -11,7 +11,7 @@ Measured on 10 December 2026 against the unchanged practice simulator. Each set 
 | Current | practice1 | 60 | 60 | 32 | 3.53 | 0 |
 | Current | practice2 | 60 | 60 | 33 | 2.92 | 0 |
 
-The previous V14 row is the intermediate run made during this session, before the latest reviewer recovery, disclosure and tool audit changes. The naive baseline had no handovers. Its outcome represents a different action policy and supplies a failure comparator.
+The previous V14 row is the intermediate run made during the 10 December evaluation, before the latest reviewer recovery, disclosure and tool audit changes. The naive baseline had no handovers. Its outcome represents a different action policy and supplies a failure comparator.
 
 ## Current measured outcomes
 
@@ -57,4 +57,16 @@ Retain the approved 0.85 threshold. The earlier isolated 0.80 experiment also re
 
 200 of 200 simultaneous model-outage requests returned P1 handover. Median 2.43 seconds, p95 2.46 seconds, maximum 2.46 seconds. These results measure the fail-safe path.
 
-The current audit contains 16 confirmed transaction targets. Case C01550 demonstrates transaction presentation and a stable second read. These are identification outcomes. Financial authority remains separately restricted.
+The saved practice audit contains 16 confirmed transaction targets. Case C01550 demonstrates transaction presentation and a stable second read. These are identification outcomes. Financial authority remains separately restricted.
+
+## Independent recheck, 11 December 2026
+
+The original development source passed 961 tests in 16.19 seconds. The financial, approval, security and audit selection passed 92 tests in 4.78 seconds. These overlap. The video preparation's 73 tests remain a separate historical selection.
+
+Saved exports reproduced 120 cases and handovers, zero agent errors, 17 staff holds, language counts and token totals. Labels remain blank. The private UTF-16 load report reproduces 200 P1 handovers and historical timings. These are evidence rechecks rather than new live runs.
+
+The current audit has 3,267 records and 16 transaction_confirmation events with CONFIRMED outcome. Independent and authenticated endpoint checks passed. The 3,235-record checkpoint remains historical.
+
+Four publication regressions were added for media preservation, LF hashes, rejection before overwrite and Git metadata preservation. [Compliance](submission-readiness.md) records final combined counts.
+
+[Governance report](governance-report.md) and [audit example](audit-example.md) explain the evidence without publishing private payloads.
