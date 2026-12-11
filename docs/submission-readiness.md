@@ -44,12 +44,12 @@ The private supplied README sections 8–11, GITHUB_GUIDE sections 2 and 6–7, 
 | Configuration example and exclusion rules | .env.example, .gitignore | Verified | Empty secrets and excluded paths checked | Actual simulator/configuration remain private |
 | Video duration, format, captions and privacy | MP4, verification report | Verified technical scope | Decode, playback, OCR and visual inspection | Dense UI text benefits from pause |
 | Video shows protection, approval, refusal and audit | video and screenshots | Partially demonstrated | Actual scenes reviewed | Protection, approval and explicit refusal not demonstrated |
-| Video plays inside README | README | Pending public playback verification | Genuine upload URL obtained through the authorized Chrome session | Public player verification pending |
+| Video plays inside README | README | Verified | Genuine attachment, anonymous player rendering and advancing playback | Repository MP4 retained as fallback |
 | Architecture and selected screenshots in README | README, docs/screenshots/ | Verified | Links and rendering checked | Redaction intentionally obscures payloads |
 | Named hand-in text file | eli_edwin_capstone4.txt | Verified | Name and repository URL checked | Student hands file to assessor |
 | Hidden live scenario and viva | No run claimed | Pending authorization | Restriction preserved | Hidden assessment not accessed or executed |
 | Manifest and safe packaging | prepare_submission.py, MANIFEST.json | Verified at final publication | Exact-file SHA-256 and staged-byte comparison | Self, Git metadata and private state excluded |
-| v1.0.2 final release | release-notes-v1.0.2.md | Withheld | Release gate checked | Mandatory evidence unresolved; v1.0.1 preserved |
+| v1.0.2 publication release | [Release](https://github.com/elienigma/selamatpay-ai-scam-support-agent/releases/tag/v1.0.2) and release-notes-v1.0.2.md | Publication checks verified | Inline playback, media, tests, security and hashes checked | Full operational and academic acceptance remains incomplete; v1.0.1 preserved |
 
 [FR/NFR traceability](requirements-checklist.md) supplies detailed requirement references.
 
@@ -83,7 +83,7 @@ The pre-revision history scan covered 140 file blobs and found no current creden
 
 ## Required next evidence
 
-A genuine GitHub attachment has now been uploaded through the authorized Chrome session. Public inline playback is being verified. Authorized operational evidence is needed for protection, approval and explicit refusal. Full case timing and labels are needed for savings and acceptance rates. The separate freeze-review interval needs policy-owner clarification. Hidden assessment and viva remain external tasks. The final-release gate stays closed until mandatory checks are resolved.
+The genuine attachment now renders and plays in the public README. Anonymous playback and byte identity with the original MP4 are verified. Authorized operational evidence is needed for protection, approval and explicit refusal. Full case timing and labels are needed for savings and acceptance rates. The separate freeze-review interval needs policy-owner clarification. Hidden assessment and viva remain external tasks. The publication-release gate covers student-controlled packaging checks. Outstanding operational and assessor evidence remains explicitly unverified.
 
 ## Publication byte verification
 
@@ -91,4 +91,20 @@ All 132 intended file entries are included in MANIFEST.json. Text is LF-normaliz
 
 ## Remote publication check
 
-The pushed implementation/documentation commit 000e8b6b4677f1ef7759057a82d192620ec3d09f was cloned independently from GitHub. All 132 manifest hashes matched and 965 tests passed in 18.35 seconds. Public README rendering and anonymous media/report access passed. The final documentation-only follow-up records those results and regenerates the manifest. The release gate and outstanding requirements above remain unchanged.
+The pushed implementation/documentation commit 000e8b6b4677f1ef7759057a82d192620ec3d09f was cloned independently from GitHub. All 132 manifest hashes matched and 965 tests passed in 18.35 seconds. Public README rendering and anonymous media/report access passed. The final documentation-only follow-up records those results and regenerates the manifest. The outstanding acceptance requirements remain recorded above. The later presentation update resolves the inline player and reevaluates the publication-release gate.
+
+## Completed README presentation and inline playback
+
+The README now includes the technology stack, repository structure, five factual badges, selected redacted screenshots and separate validation, governance, audit, responsible-AI and publication sections. Historical 965-test checkpoints remain distinct from newly executed checks.
+
+The existing MP4 was uploaded through the user-authorized Chrome session using GitHub's draft attachment control. No issue was submitted. The genuine URL is on its own line in the README. The publicly rendered inline player was tested in an anonymous browser with the video in view. Playback advanced, readyState was 4, dimensions were 1920 by 1080, duration was 150 seconds and no media error was reported. The rendered media matched the original 1,899,659-byte MP4 exactly.
+
+The four publication regressions passed again in 1.20 seconds during this documentation-only update. Documentation links, UTF-8 and all five badge resources passed. No application or packaging logic changed, so historical full-suite results remain the documented checkpoints.
+
+Student-controlled publication presentation and inline playback are now verified. The publication-release gate passes after inline playback, media, testing, security and manifest checks. Required video outcome coverage, full case timing, labels and policy-owner clarification remain unresolved. Live protection, operational approval, explicit refusal and hidden/viva acceptance remain unverified. v1.0.1 is preserved.
+
+
+
+## Publication release scope
+
+[v1.0.2](https://github.com/elienigma/selamatpay-ai-scam-support-agent/releases/tag/v1.0.2) packages the verified publication files and the unchanged demonstration MP4. The release gate was reevaluated against the current request's student-controlled publication checks after the genuine inline player was verified. Full academic and operational acceptance remains incomplete as described in the compliance table. Release notes disclose every outstanding limitation.

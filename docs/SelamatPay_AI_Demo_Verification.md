@@ -28,4 +28,6 @@ Current customer and attacker requests went to staff. Existing C01550 shows veri
 
 The 73 isolated tests shown in the video remain a historical preparation result. The final audit separately ran the original 961 tests and a 92-test selection including audit tests. After four publication regressions were added, the publication suite passed 965 tests in 15.13 seconds. These selections overlap.
 
-A genuine attachment was uploaded through the authorized Chrome session during the README presentation update. Its URL is inserted on its own line in the README. Public inline rendering and playback are being verified. The repository MP4 and screenshot links remain available.
+A genuine attachment was uploaded through the authorized Chrome session during the README presentation update. Its URL is inserted on its own line in the README. Public inline rendering and advancing playback were independently verified in a signed-out browser. The repository MP4 and screenshot links remain available.
+
+The publicly rendered player advanced with readyState 4 and no media error. Its delivered resource was downloaded and compared byte for byte with the original 1,899,659-byte MP4. The stable attachment URL is published; temporary signed media URLs are excluded from the documentation.

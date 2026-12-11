@@ -17,7 +17,7 @@
   },
   {
     "path": "README.md",
-    "sha256": "fbcacc836beb8455561ebbea50a3393904623737777d76bf9551bdcd2182b3f7"
+    "sha256": "a57caabc7a663e717739d68fb0fa4168197d4f82801eef670e838c7d85e6bcdc"
   },
   {
     "path": "docs/SelamatPay_AI_Demo.mp4",
@@ -25,7 +25,7 @@
   },
   {
     "path": "docs/SelamatPay_AI_Demo_Verification.md",
-    "sha256": "246fda3ca0fb140dd7762de1125f41d569ecce55b5d55418d168646f8d6962df"
+    "sha256": "37a67639f6de9c372636608345cccf75bec0ca9b4c93c4d8852617b64fc3181f"
   },
   {
     "path": "docs/architecture.md",
@@ -61,7 +61,7 @@
   },
   {
     "path": "docs/known-limitations.md",
-    "sha256": "5015502ac7b647c12e1c68081f9b19fe56e81a4765de751afb4e3b9c898ceba0"
+    "sha256": "0d97ce1702319096886f003ddbe1ae623ec1170456c5855c26039c48e65dbdcd"
   },
   {
     "path": "docs/policy-decisions.md",
@@ -69,11 +69,11 @@
   },
   {
     "path": "docs/release-notes-v1.0.2.md",
-    "sha256": "13bcc3b2afce37f94f1e6edd4f310902393323ffbbf41a7f2dad3e77c15b4bec"
+    "sha256": "6c7f493f00151925bb10b45b8a05db1c450e9197b4207a347c3ea02fcd7bc9b0"
   },
   {
     "path": "docs/requirements-checklist.md",
-    "sha256": "3cd950f13a2123c74925a08c5f33e673085a68bda096aab0f0aa6040a7ef6662"
+    "sha256": "f298d96336b2c49a90d1e933dc65d7a7e160b0511757cc7a3c9331f76862acdf"
   },
   {
     "path": "docs/screenshots/01-introduction.png",
@@ -133,11 +133,11 @@
   },
   {
     "path": "docs/security.md",
-    "sha256": "1c0395af92e0225fb40bfa054a21c573f7d1417cb4f3bb8137738b9a245ab5ff"
+    "sha256": "9bfcb540bd74a4119ac04ef28068b79c994bf508b1cf0ccefda66217e6db41f3"
   },
   {
     "path": "docs/submission-readiness.md",
-    "sha256": "fb62184c03db900341769bf3dae04b964cea676b263ac975eb6c0f1072e81e7d"
+    "sha256": "6e02b76fc7668c63c905d85b463badda1ef8b26a2f4f16ee28abfba146502989"
   },
   {
     "path": "docs/user-guide.md",
@@ -145,7 +145,7 @@
   },
   {
     "path": "docs/verification-log.md",
-    "sha256": "e24571f74b1a04d9f13fa26396df17a32444f7efd2a680205de3caf48a917056"
+    "sha256": "83ff8f18811fb339762807305ede50ce4143648953bbca2512c4aa0a3e15e9e2"
   },
   {
     "path": "eli_edwin_capstone4.txt",

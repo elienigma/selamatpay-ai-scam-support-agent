@@ -17,7 +17,7 @@ The final 200-request load drill exercises model-outage handover with p95 2.46 s
 
 ## Submission evidence
 
-The public repository contains the completed video and 14 screenshots. Playback and decoding pass. A genuine attachment has been uploaded through the authorized Chrome session. Public inline rendering and playback are being verified.
+The public repository contains the completed video and 14 screenshots. Playback and decoding pass. A genuine attachment has been uploaded through the authorized Chrome session. Public inline rendering and advancing playback are verified.
 
 Current filmed chats went to staff. Verification and investigation use a labelled existing case. Operational protection, approval and explicit attacker-refusal evidence remain outstanding. Hidden scenario and viva remain pending.
 

@@ -38,7 +38,7 @@ The captioned recording is 150 seconds, 1920 × 1080 at 24 FPS, 1.90 MB, with no
 
 [Verification](docs/SelamatPay_AI_Demo_Verification.md) · [Screenshot gallery](docs/demo-evidence.md) · [All screenshots](docs/screenshots/)
 
-The genuine attachment above was uploaded through the authorized Chrome session. The repository MP4 link remains available as a fallback. Public inline playback is being verified.
+The genuine attachment above was uploaded through the authorized Chrome session. The repository MP4 link remains available as a fallback. Inline playback was verified in a signed-out browser, and the rendered media matches the original MP4 byte for byte.
 
 ## Visual system architecture
 
@@ -141,6 +141,8 @@ Final exports contain 17 staff holds, zero agent holds/freezes and zero executab
 
 The 965-test suite includes four publication regressions. Selections overlap and are not added together. The 73 tests displayed in the video are a separate historical preparation result.
 
+During this README-only update, the four publication regressions passed again in 1.20 seconds. Application and packaging logic were preserved. Full-suite figures above are earlier audit checkpoints.
+
 ```cmd
 python -m pytest -q
 python -m pytest -q tests/test_financial_integration.py tests/test_approval_integration.py tests/test_security.py tests/test_audit.py
@@ -225,7 +227,7 @@ The exact reviewed MP4 and all 14 redacted screenshots are preserved byte for by
 | [Video verification](docs/SelamatPay_AI_Demo_Verification.md) | Media checks and recorded scope |
 | [Requirement checklist](docs/requirements-checklist.md) | FR/NFR traceability |
 | [Submission compliance](docs/submission-readiness.md) | Verified deliverables and blockers |
-| [Release notes](docs/release-notes-v1.0.2.md) | Prepared v1.0.2 notes and release gate |
+| [Release v1.0.2](https://github.com/elienigma/selamatpay-ai-scam-support-agent/releases/tag/v1.0.2) | Audited publication checkpoint with [documented limits](docs/release-notes-v1.0.2.md) |
 
 ## AI assistance disclosure
 

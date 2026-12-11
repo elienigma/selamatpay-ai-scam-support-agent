@@ -71,7 +71,7 @@ Video decoding and browser playback passed. All 14 screenshots are 1920 by 1080.
 
 All 140 pre-revision historical Git file blobs were scanned against current private credentials and common key patterns. No credential, runtime-path or non-example email match was found. Synthetic verification inputs remain in tests. Pattern checks leave uncertainty for arbitrary names and unknown historical secrets.
 
-MIT attribution is ELI EDWIN, confirmed by the student. The uploader requires GitHub sign-in. Attachment playback, hidden assessment, viva and live protection/approval evidence remain open.
+MIT attribution is ELI EDWIN, confirmed by the student. At that checkpoint the uploader required GitHub sign-in, and attachment playback and assessment evidence remained open. The attachment blocker was subsequently resolved in the completed presentation update below.
 
 Packaging now preserves reviewed media and normalizes text to LF. Four regressions check packaging safety. Final counts appear in the compliance report. Existing v1.0.1 is preserved. v1.0.2 is withheld while mandatory checks remain unresolved.
 
@@ -90,6 +90,22 @@ This final documentation update records that check without changing the tested a
 
 The repository was fetched and found current at 27dc3e78c5af10f8ffbadd6e3687203c6b6f7606 before edits. README presentation now includes five clearly scoped badges, the technology stack, repository structure, documented 965-test checkpoints, selected existing screenshots and distinct policy, audit and responsible-AI sections.
 
-The user authorized the signed-in Chrome session. The GitHub draft uploader returned a genuine user-attachments URL for the existing MP4. No issue was submitted. Public availability and inline playback are being verified before the embedding requirement is marked complete. The existing MP4 and all screenshots remain unchanged.
+The user authorized the signed-in Chrome session. The GitHub draft uploader returned a genuine user-attachments URL for the existing MP4. No issue was submitted. At that stage public availability and inline playback were pending. The completed checks are recorded below. The existing MP4 and all screenshots remain unchanged.
 
 The release gate is reevaluated against student-controlled publication requirements while preserving known external and operational limitations. The hidden assessment is not executed.
+
+## Completed README presentation and inline playback
+
+The README now includes the technology stack, repository structure, five factual badges, selected redacted screenshots and separate validation, governance, audit, responsible-AI and publication sections. Historical 965-test checkpoints remain distinct from newly executed checks.
+
+The existing MP4 was uploaded through the user-authorized Chrome session using GitHub's draft attachment control. No issue was submitted. The genuine URL is on its own line in the README. The publicly rendered inline player was tested in an anonymous browser with the video in view. Playback advanced, readyState was 4, dimensions were 1920 by 1080, duration was 150 seconds and no media error was reported. The rendered media matched the original 1,899,659-byte MP4 exactly.
+
+The four publication regressions passed again in 1.20 seconds during this documentation-only update. Documentation links, UTF-8 and all five badge resources passed. No application or packaging logic changed, so historical full-suite results remain the documented checkpoints.
+
+Student-controlled publication presentation and inline playback are now verified. The publication-release gate passes after inline playback, media, testing, security and manifest checks. Required video outcome coverage, full case timing, labels and policy-owner clarification remain unresolved. Live protection, operational approval, explicit refusal and hidden/viva acceptance remain unverified. v1.0.1 is preserved.
+
+
+
+## Publication release decision
+
+The current request scopes release eligibility to student-controlled publication requirements. Those checks pass following genuine attachment upload, anonymous inline playback, preserved media, document/security review and manifest verification. [v1.0.2](https://github.com/elienigma/selamatpay-ai-scam-support-agent/releases/tag/v1.0.2) is the audited publication checkpoint. Its notes preserve the outstanding operational and assessor requirements. The earlier withholding decision describes the checkpoint before inline embedding was available.
