@@ -1,18 +1,18 @@
 # Final submission audit and compliance
 
-Audited 11 December 2026. Verdict â€” published engineering package updated and verified within the scopes below. Mandatory assessment evidence remains outstanding, so complete submission readiness cannot be declared.
+Audited 11 December 2026. Verdict — published engineering package updated and verified within the scopes below. Mandatory assessment evidence remains outstanding, so complete submission readiness cannot be declared.
 
 ## Authoritative sources
 
-The private supplied README sections 8â€“11, GITHUB_GUIDE sections 2 and 6â€“7, GRADING_CRITERIA_STUDENT Aâ€“M and capstone4_user_requirements.docx, SP-URS-004 v1.1, were read. The URS includes FR-01â€“FR-26, NFR-01â€“NFR-08, AC-1â€“AC-8, Annex A policy and O1â€“O11/CR-001. Assignment materials, hidden scenarios and simulator internals are excluded from publication.
+The private supplied README sections 8–11, GITHUB_GUIDE sections 2 and 6–7, GRADING_CRITERIA_STUDENT A–M and capstone4_user_requirements.docx, SP-URS-004 v1.1, were read. The URS includes FR-01–FR-26, NFR-01–NFR-08, AC-1–AC-8, Annex A policy and O1–O11/CR-001. Assignment materials, hidden scenarios and simulator internals are excluded from publication.
 
 ## Status definitions
 
-- Verified â€” independently checked published files or reproduced test evidence.
-- Fixture-tested â€” implemented behaviour exercised with synthetic authority and temporary state.
-- Live practice â€” demonstrated historical practice evidence, rechecked from saved exports.
-- Pending authorization â€” requires a separately authorized operator or external assessment.
-- Unverified â€” required evidence is missing or cannot establish the specified outcome.
+- Verified — independently checked published files or reproduced test evidence.
+- Fixture-tested — implemented behaviour exercised with synthetic authority and temporary state.
+- Live practice — demonstrated historical practice evidence, rechecked from saved exports.
+- Pending authorization — requires a separately authorized operator or external assessment.
+- Unverified — required evidence is missing or cannot establish the specified outcome.
 
 ## Requirement compliance
 
@@ -20,7 +20,7 @@ The private supplied README sections 8â€“11, GITHUB_GUIDE sections 2 and 6�
 | --- | --- | --- | --- | --- |
 | Source, prompts, policy and run instructions | src/, prompts/, policy/, README, user-guide.md | Verified | Source comparison, tests, installation review | Private simulator and settings required |
 | Policy in code and machine-readable file | policy engine, baseline_v1.yaml | Fixture-tested | Policy/integration suite | Operational authority unchanged |
-| Plain-language Annex A and O1â€“O11 | policy-decisions.md | Partially verified | URS and YAML comparison | Maximum wallet-freeze review interval lacks an approved value |
+| Plain-language Annex A and O1–O11 | policy-decisions.md | Partially verified | URS and YAML comparison | Maximum wallet-freeze review interval lacks an approved value |
 | CR-001 and economics | policy-decisions.md, evaluation.md | Documented recommendation | Baseline retained, costs checked | 0.80 comparison is historical; missing outcome labels prevent acceptance-rate comparison |
 | Users, flow, AI/code/human design | architecture.md and architecture.png | Verified | Diagram and implementation review | Production staff identity is external |
 | Time saved through protection/closure | cost-performance.md | Unverified | Triage/queue reaggregated | Staff review and closure duration unavailable |
@@ -77,7 +77,7 @@ The original launch instructions depended on unpublished governance state. The u
 
 ## Privacy and media checks
 
-The 150-second H.264 MP4 is 1920 Ã— 1080, 24 FPS and 1,899,659 bytes, with no audio. All 14 PNGs are 1920 Ã— 1080 and are preserved. Full decoding and browser playback passed. Every screenshot and 75 sampled frames were reviewed. No configured-secret match was found. Timing and audit-display OCR flags were investigated. Sampling leaves uncertainty between frames and for arbitrary names.
+The 150-second H.264 MP4 is 1920 × 1080, 24 FPS and 1,899,659 bytes, with no audio. All 14 PNGs are 1920 × 1080 and are preserved. Full decoding and browser playback passed. Every screenshot and 75 sampled frames were reviewed. No configured-secret match was found. Timing and audit-display OCR flags were investigated. Sampling leaves uncertainty between frames and for arbitrary names.
 
 The pre-revision history scan covered 140 file blobs and found no current credential, common key pattern, non-example email or forbidden runtime-path matches. Synthetic verification/security inputs in tests are retained as explicit fixtures. Git metadata includes the author's confirmed name and a public noreply commit address. No credential rotation was indicated by these checks.
 
