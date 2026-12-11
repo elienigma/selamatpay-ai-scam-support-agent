@@ -88,3 +88,7 @@ An authenticated GitHub browser upload is needed for the inline attachment playe
 ## Publication byte verification
 
 All 132 intended file entries are included in MANIFEST.json. Text is LF-normalized under .gitattributes, and binaries are unchanged. The independent verifier compares each file hash with both local bytes and Git's staged representation. Git metadata and the manifest itself are excluded. Source line-ending normalization changes formatting only. Application behaviour and financial policies are unchanged.
+
+## Remote publication check
+
+The pushed implementation/documentation commit 000e8b6b4677f1ef7759057a82d192620ec3d09f was cloned independently from GitHub. All 132 manifest hashes matched and 965 tests passed in 18.35 seconds. Public README rendering and anonymous media/report access passed. The final documentation-only follow-up records those results and regenerates the manifest. The release gate and outstanding requirements above remain unchanged.
